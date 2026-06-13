@@ -1,0 +1,35 @@
+[
+  {
+    "base": "vanille",
+    "glacage": "chocolat",
+    "creme": "oui",
+    "cerise": "oui",
+    "nom": "Pierre",
+    "adresse": "Lévis",
+    "prix": "16 $",
+    "date": "2025-12-08T03:44:52.196Z",
+    "id": 1765165492196
+  },
+  {
+    "base": "chocolat",
+    "glacage": "chocolat",
+    "creme": "non",
+    "cerise": "non",
+    "nom": "firas",
+    "adresse": "levis",
+    "prix": "14 $",
+    "date": "2025-12-08T22:36:09.168Z",
+    "id": 1765233369168
+  },
+  {
+    "base": "vanille",
+    "glacage": "chocolat",
+    "creme": "oui",
+    "cerise": "oui",
+    "nom": "firas",
+    "adresse": "quebec",
+    "prix": "16 $",
+    "date": "2025-12-08T22:41:15.438Z",
+    "id": 1765233675438
+  }
+]
