@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+main {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+header {
+  background-color: #ffc0cb;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  padding: 5px 10px;
+  justify-content: space-between;
+  align-items: center;
+  /* margin-bottom: 10px; */
+}
+header .logo img {
+  width: 100px;
+  height: 80px;
+  border-radius: 50%;
+}
+header nav {
+  display: flex;
+  gap: 10px;
+}
+header nav a {
+  color: antiquewhite;
+  text-decoration: none;
+  border: 2px solid antiquewhite;
+  padding: 5px 8px;
+  font-size: 18px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+header nav a:hover,
+header nav a.active {
+  font-weight: 800;
+  color: #464443;
+  background-color: antiquewhite;
+}
+header nav a i {
+  margin-right: 5px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffc0cb;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+  gap: 10px;
+  padding: 5px;
+}
+footer section.adresse-container {
+  width: 50%;
+}
+footer section.adresse-container h3 {
+  text-align: center;
+  font-size: 2rem;
+  color: whitesmoke;
+}
+footer section.adresse-container h3 i {
+  margin-right: 5px;
+}
+footer section.adresse-container p {
+  text-align: center;
+  color: whitesmoke;
+}
+
+footer section.icons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+footer section.icons a:nth-child(1) {
+  color: #0084ff;
+}
+footer section.icons a:nth-child(2) {
+  color: #f56040;
+}
+footer section.icons a:nth-child(3) {
+  color: #fd1d1d;
+}
+footer section.icons a:nth-child(3) i {
+  font-size: 2.4rem;
+}
+footer section.icons a:nth-child(4) {
+  color: black;
+}
+footer section.icons a i {
+  font-size: 2rem;
+}
+footer section.icons a:hover {
+  transform: scale(1.1);
+}
+@media (max-width: 576px) {
+  header nav {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 680px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+  footer section.adresse-container {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+}
+
+@media (min-width: 992px) {
+}
+
+@media (min-width: 1200px) {
+}
+
+@media (min-width: 691px) and (min-width: 1400px) {
+}
