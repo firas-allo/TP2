@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commande</title>
+  
+    <!-- link css -->
+    <link rel="stylesheet" href="feuillesStyle/commande.css" />
+    <link rel="stylesheet" href="feuillesStyle/styles.css" />
+
+    <!-- link fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+
+    <!-- link Boostrap -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+      rel="stylesheet"/>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"/>
+    
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <a href="accueil.html"><img src="images/logo1.jpg" alt="logo" /></a>
+      </div>
+      <nav class="menu">
+        <a href="accueil.html">Accueil</a>
+        <a href="#" class="active">Commande en ligne</a>
+        <a href="historique.html"> Historique</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="cake">
+          <div class="row">
+            <div class="col-sm-12 col-md-12 col-lg-5">
+              <div class="cakepre" id="cakepreview">
+                <div class="extra-position">
+                  <div id="cerisecreme"></div>
+                </div>
+                <div id="typecake"></div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-12 col-lg-7">
+              <h2>
+                <i class="fa fa-shopping-cart" aria-hidden="true"></i>Faire vos choix
+              </h2>
+              <form id="cakeform">
+                <div class="mb-3">
+                  <label for="saveurbase" class="form-label">Saveur de base</label>
+                  <select
+                    class="form-select"
+                    id="saveurbase"
+                    onchange="cakeimage()"
+                    required
+                    name="base">
+                    <option value="" disabled selected>Sélectionner</option>
+                    <option value="vanille">Vanille</option>
+                    <option value="chocolat">Chocolat</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="saveurglace" class="form-label">Saveur de glaçage</label>
+                  <select
+                    class="form-select"
+                    id="saveurglace"
+                    onchange="cakeimage()"
+                    name="glacage">
+                    <option value="" disabled selected>Sélectionner</option>
+                    <option value="vanille">Vanille</option>
+                    <option value="chocolat">Chocolat</option>
+                    <option value="fraise">Fraise</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="creme"
+                      onchange="cakeimage()"
+                      name="creme"/>
+                    <label class="form-check-label" for="whippedCreamCheck">
+                      Crème fouettée
+                    </label>
+                  </div>
+                </div>
+
+                <div class="mb-4">
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="cerise"
+                      name="cerise"
+                      onchange="cakeimage()"/>
+                    <label class="form-check-label" for="cherryCheck">
+                      Cerise
+                    </label>
+                  </div>
+                </div>
+                <div class="row mb-4">
+                  <div class="col-md-6">
+                    <label for="nombre" class="form-label">Nom et prénom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="nombre"
+                      name="nom"
+                      required/>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="direccion" class="form-label">Adresse</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="direccion"
+                      name="adresse"
+                      required/>
+                  </div>
+                </div>
+
+                <!-- Les boutons -->
+                <div class="text-center">
+                  <button
+                    type="button"
+                    class="btn btn-primary me-2"
+                    onclick="reset()">
+                    Annuler
+                  </button>
+                  <button type="submit" class="btn btn-primary" onclick="">
+                    Commander
+                  </button>
+                </div>
+
+                <!-- Prix -->
+                <div>
+                  Total : <span id="totalPrice" name="totalPrice" class="fw-bold">0 $</span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <section class="adresse-container">
+        <h3><i class="fa fa-map-marker"></i>Emplacement</h3>
+        <p>23, rue Notre-Dame, Québec, QC, G1K 4E9</p>
+      </section>
+      <section class="icons">
+        <a href="https://www.facebook.com/" target="_blank"
+          ><i class="fa fa-facebook-square"></i
+        ></a>
+        <a href="https://www.instagram.com/" target="_blank"
+          ><i class="fa fa-instagram"></i
+        ></a>
+        <a href="https://www.youtube.com/" target="_blank"
+          ><i class="fa fa-youtube-square"></i
+        ></a>
+        <a href="https://x.com/" target="_blank"
+          ><i class="fa fa-twitter"></i
+        ></a>
+      </section>
+    </footer>
+
+
+    <script src="scripts/commande.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>

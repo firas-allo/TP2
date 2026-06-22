@@ -1,0 +1,62 @@
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1px;
+  background-image: url(../images/fondo.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  border-radius: 3px;
+  text-align: center;
+  width: 500px;
+  height: 300px;
+}
+
+.info h2 {
+  font-size: 50px;
+  line-height: 80px;
+  color: rgb(161, 106, 38);
+}
+
+.info p {
+  color: beige;
+}
+
+@media (max-width: 890px) {
+  main .etudiant-container {
+    flex-direction: column;
+  }
+  main .etudiant-container .texto {
+    width: 100%;
+  }
+  main .etudiant-container .fotos {
+    width: 100%;
+  }
+}
+
+@media (min-width: 891px) and (max-width: 1072px) {
+  main .etudiant-container .texto {
+    width: 50%;
+  }
+  main .etudiant-container .fotos {
+    width: 50%;
+  }
+}
